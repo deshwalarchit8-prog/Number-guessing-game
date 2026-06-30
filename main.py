@@ -18,8 +18,6 @@ def guess_no_info(g_n):
 difficulty_type = input("Choose a difficulty. Type 'easy' or 'hard': \n").lower()
 
 computer_choice = random.randint(1, 100) # Global variable for guess_no_info() function.
-# guess_no = int(input("Make a guess: "))
-print(f"Computer choice: {computer_choice}")
 
 is_game_over = False
 
